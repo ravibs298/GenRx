@@ -662,8 +662,8 @@ PW_HACKATHON/
 |---|
 | **[Nisha Rathour]** | 
 | **[Rudra Pratap Singh]** | 
-| **[Ritesh Singh]** |
-| **[Sameer Maurya]** | 
+| **[Ravi Bhushan Singh]** |
+| **[Sameer Maurya]** |
 
 > Built for **RIFT 2026 Hackathon** — GenRx (PharmaGuard Problem Statement)  
 > Submission hashtags: `#RIFT2026`
