@@ -656,18 +656,6 @@ PW_HACKATHON/
 
 ---
 
-## 👥 Team Members
-
-| Name |
-|---|
-| **[Nisha Rathour]** | 
-| **[Rudra Pratap Singh]** | 
-| **[Ravi Bhushan Singh]** |
-| **[Sameer Maurya]** |
-
-> Built for **RIFT 2026 Hackathon** — GenRx (PharmaGuard Problem Statement)  
-> Submission hashtags: `#RIFT2026`
-
 ## 📄 License
 
 This project is licensed under the **MIT License**.
